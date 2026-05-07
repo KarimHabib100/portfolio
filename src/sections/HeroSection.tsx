@@ -3,11 +3,11 @@ import Magnet from '../components/Magnet'
 import ContactButton from '../components/ContactButton'
 
 const techBadges = [
-  { label: 'LangGraph', pos: { top: '12%', left: '-10%' }, xDir: -20, delay: 0.85 },
-  { label: 'RAG', pos: { top: '8%', right: '-8%' }, xDir: 20, delay: 0.9 },
-  { label: 'PyTorch', pos: { bottom: '38%', left: '-14%' }, xDir: -20, delay: 0.95 },
-  { label: 'FastAPI', pos: { bottom: '22%', right: '-12%' }, xDir: 20, delay: 1.0 },
-  { label: 'LangChain', pos: { top: '50%', left: '-16%' }, xDir: -20, delay: 1.05 },
+  { label: 'LangGraph', pos: { top: '6%',    left: '-10%'  }, xDir: -20, delay: 0.85 },
+  { label: 'RAG',       pos: { top: '6%',    right: '-8%'  }, xDir:  20, delay: 0.9  },
+  { label: 'LangChain', pos: { top: '48%',   left: '-16%'  }, xDir: -20, delay: 1.05 },
+  { label: 'PyTorch',   pos: { bottom: '28%',right: '-12%' }, xDir:  20, delay: 0.95 },
+  { label: 'FastAPI',   pos: { bottom: '6%', right: '-12%' }, xDir:  20, delay: 1.0  },
 ]
 
 const navLinks = ['About', 'Services', 'Projects', 'Contact']
@@ -43,7 +43,7 @@ export default function HeroSection() {
       <div className="overflow-hidden px-6 md:px-10">
         <FadeIn delay={0.15} y={40}>
           <h1
-            className="hero-heading font-black uppercase tracking-tight leading-none whitespace-nowrap w-full mt-6 sm:mt-4 md:-mt-4 text-[18vw] sm:text-[16vw] md:text-[11vw] lg:text-[12.5vw]"
+            className="hero-heading font-black uppercase tracking-tight leading-none whitespace-nowrap w-full mt-6 sm:mt-4 md:-mt-4 text-[13vw] sm:text-[14vw] md:text-[11vw] lg:text-[12.5vw]"
           >
             Hi, I&apos;m Karim
           </h1>
@@ -57,8 +57,8 @@ export default function HeroSection() {
             <img
               src="/portrait.png"
               alt="Karim Habib"
-              className="w-full object-cover h-[55vw] sm:h-[65vw] md:h-auto"
-              style={{ filter: 'grayscale(20%) contrast(1.05)' }}
+              className="w-full object-cover h-[80vw] sm:h-[75vw] md:h-auto"
+              style={{ filter: 'grayscale(20%) contrast(1.05)', objectPosition: 'center center' }}
               loading="eager"
               decoding="async"
             />
@@ -85,7 +85,7 @@ export default function HeroSection() {
       </div>
 
       {/* Bottom Bar */}
-      <div className="flex justify-between items-end flex-1 px-6 md:px-10 pb-7 sm:pb-8 md:pb-10 relative z-20">
+      <div className="flex justify-between items-end md:flex-1 mt-6 md:mt-0 px-6 md:px-10 pb-7 sm:pb-8 md:pb-10 relative z-20">
         <FadeIn delay={0.35} y={20}>
           <p
             className="text-[#C8D8E2] font-light uppercase tracking-wide leading-snug max-w-[180px] sm:max-w-[240px] md:max-w-[280px]"
